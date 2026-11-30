@@ -8,14 +8,14 @@ SIMPOS adalah aplikasi berbasis Python dan PostgreSQL untuk mencatat dan memanta
 SIMPOS memiliki dua role:
 
 1. **Admin/Supervisor**: mengelola pemasok dan bahan baku, memverifikasi penerimaan, memantau stok dan produksi, melihat laporan, serta membuat dan menonaktifkan akun Orang Lapangan.
-2. **Orang Lapangan**: mencatat penerimaan bahan, melihat stok, membuat batch produksi, memperbarui status produksi, mencatat hasil produksi, dan memasukkan hasil pengujian kualitas.
+2. **Pekerja Lapangan**: mencatat penerimaan bahan, melihat stok, membuat batch produksi, memperbarui status produksi, mencatat hasil produksi, dan memasukkan hasil pengujian kualitas.
 
 Aplikasi menyediakan login dan logout. Pendaftaran publik tidak tersedia; akun Orang Lapangan dibuat oleh Admin melalui menu Manajemen Pengguna.
 
 ## Fitur Utama
 
 - Login sederhana menggunakan username dan password.
-- Pembatasan menu berdasarkan role Admin dan Orang Lapangan.
+- Pembatasan menu berdasarkan role Admin dan Pekerja Lapangan.
 - Pengelolaan data pemasok dan bahan baku.
 - Pencatatan penerimaan bahan dengan status Menunggu, Disetujui, atau Ditolak.
 - Stok hanya bertambah setelah penerimaan disetujui Admin.
@@ -27,7 +27,7 @@ Aplikasi menyediakan login dan logout. Pendaftaran publik tidak tersedia; akun O
 
 ## Alur Kerja
 
-1. Orang Lapangan login dan mencatat penerimaan bahan baku.
+1. Pekerja Lapangan login dan mencatat penerimaan bahan baku.
 2. Penerimaan tersimpan dengan status Menunggu dan belum menambah stok.
 3. Admin login, memeriksa penerimaan, lalu menyetujui atau menolaknya.
 4. Jika disetujui, stok bahan baku bertambah sesuai detail penerimaan.
