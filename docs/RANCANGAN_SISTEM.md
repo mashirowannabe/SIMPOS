@@ -32,7 +32,7 @@ SIMPOS menggunakan login dengan dua role. Pendaftaran publik tidak tersedia.
 ## 3. Autentikasi
 
 - Akun Admin awal dibuat oleh `init_db.py` berdasarkan konfigurasi `ADMIN_NAME`, `ADMIN_USERNAME`, dan `ADMIN_PASSWORD` pada file lokal `.env`.
-- Password disimpan sebagai hash PBKDF2-HMAC-SHA256 dengan salt acak.
+- Sistem memeriksa username dan password yang dimasukkan dengan data akun pada tabel `pengguna`.
 - Admin membuat akun Orang Lapangan melalui menu Manajemen Pengguna.
 - Akun nonaktif tidak dapat login.
 - Pengguna dapat logout untuk mengakhiri sesi CLI.
