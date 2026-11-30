@@ -14,7 +14,7 @@ Aplikasi menyediakan login dan logout. Pendaftaran publik tidak tersedia; akun O
 
 ## Fitur Utama
 
-- Login dengan password yang disimpan dalam bentuk hash PBKDF2-HMAC-SHA256.
+- Login sederhana menggunakan username dan password.
 - Pembatasan menu berdasarkan role Admin dan Orang Lapangan.
 - Pengelolaan data pemasok dan bahan baku.
 - Pencatatan penerimaan bahan dengan status Menunggu, Disetujui, atau Ditolak.
@@ -55,7 +55,7 @@ Aplikasi menyediakan login dan logout. Pendaftaran publik tidak tersedia; akun O
 5. Isi konfigurasi database dan akun Admin awal di `.env`:
    - `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`
    - `ADMIN_NAME`, `ADMIN_USERNAME`, `ADMIN_PASSWORD`
-6. Pastikan `ADMIN_PASSWORD` minimal 8 karakter dan ganti nilai contoh dengan password milikmu.
+6. Isi `ADMIN_PASSWORD` dengan password awal pilihanmu.
 7. Pasang dependensi:
    `python -m pip install -r requirements.txt`
 8. Buat tabel dan akun Admin awal:
@@ -70,7 +70,7 @@ Aplikasi menyediakan login dan logout. Pendaftaran publik tidak tersedia; akun O
 
 File `database/seed_data.sql` berisi data contoh yang saling berelasi untuk pemasok, bahan baku, penerimaan, detail penerimaan, batch, pemakaian bahan, produk kompos, dan pengujian kualitas.
 
-Jalankan file tersebut melalui Query Tool pgAdmin setelah `python init_db.py` berhasil. File data contoh ditujukan untuk dijalankan satu kali pada database kosong agar tidak membuat data duplikat. Akun Admin dibuat oleh `init_db.py`, bukan oleh file seed.
+Jalankan file tersebut melalui Query Tool pgAdmin setelah `python init_db.py` berhasil. File data contoh ditujukan untuk dijalankan satu kali pada database kosong agar tidak membuat data duplikat. Akun Admin dibuat oleh `init_db.py`, bukan oleh file seed. Untuk tugas ini, login menggunakan pemeriksaan username dan password sederhana; jangan gunakan password yang sama dengan akun pribadi penting.
 
 ## Struktur Proyek
 
